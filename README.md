@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Brian Barrera 👋
 
-<!--
-**bbarreradev/bbarreradev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Full Stack Developer specialized in building modern, high-converting websites.
 
-Here are some ideas to get you started:
+I help businesses grow their online presence with fast, responsive and visually engaging web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💼 What I do
+
+✨ Landing pages designed to convert visitors into clients  
+⚡ High-performance web apps (React / Next.js)  
+📈 SEO & performance optimization  
+🎯 Focus on user experience and business results  
+
+---
+
+## 🛠 Tech Stack
+
+💻 Frontend: React, Next.js, Tailwind CSS  
+🧠 Backend: Node.js  
+🚀 Deployment: Vercel  
+
+---
+
+## 🌐 Featured Projects
+
+🏋️ Fitness Landing Page  
+🍽 Restaurant Landing Page  
+💼 Personal Portfolio  
+
+👉 (Links coming soon)
+
+---
+
+## 📫 Contact
+
+📧 bbarrera.dev@gmail.com  
+
+---
+
+## ⚡ Availability
+
+🟢 Available for freelance work  
+
+Let's build something great 🚀
